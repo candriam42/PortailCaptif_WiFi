@@ -1,0 +1,43 @@
+# Core Django dependencies
+Django==5.0.5
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.0
+django-cors-headers==4.3.1
+django-filter==23.5
+drf-yasg==1.21.7
+celery==5.3.6
+redis==5.0.1
+gunicorn==21.2.0
+
+# Database
+psycopg2-binary==2.9.9
+dj-database-url==2.1.0
+
+# Security
+argon2-cffi==23.1.0
+django-argon2-password-hasher==1.0.2
+python-dotenv==1.0.1
+django-csp==3.7
+
+# Validation & Utilities
+email-validator==2.1.0
+phonenumbers==8.13.30
+Pillow==10.2.0
+python-magic==0.4.27
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+factory-boy==3.3.0
+
+# Linting and code quality
+black==23.12.1
+isort==5.13.2
+flake8==7.0.0
+mypy==1.8.0
+pre-commit==3.6.0
+
+# Monitoring & Logging
+sentry-sdk==1.40.0
+django-prometheus==2.3.1
